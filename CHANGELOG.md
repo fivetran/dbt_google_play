@@ -1,11 +1,13 @@
 # dbt_google_play v1.5.0
 
+[PR #41](https://github.com/fivetran/dbt_google_play/pull/41) includes the following updates:
+
 ## Schema/Data Change
 **1 total change • 0 possible breaking changes**
 
 | Data Model(s) | Change type | Old | New | Notes |
 | ------------- | ----------- | --- | --- | ----- |
-| google_play__app_version_report<br>google_play__country_report<br>google_play__device_report<br>google_play__finance_report<br>google_play__os_version_report<br>google_play__overview_report<br>stg_google_play__store_performance_source | New column |  | inferred_app_name | Adds `inferred_app_name`, which is the text after the final period in `package_name`. For example, `com.mwaysolutions.messeDd.Caravan` becomes `Caravan`. Use it to match Google Play apps with apps from other stores. `package_name` is unchanged. |
+| google_play__app_version_report<br>google_play__country_report<br>google_play__device_report<br>google_play__finance_report<br>google_play__os_version_report<br>google_play__overview_report<br>stg_google_play__earnings<br>stg_google_play__stats_crashes_app_version<br>stg_google_play__stats_crashes_os_version<br>stg_google_play__stats_crashes_overview<br>stg_google_play__stats_installs_app_version<br>stg_google_play__stats_installs_country<br>stg_google_play__stats_installs_device<br>stg_google_play__stats_installs_os_version<br>stg_google_play__stats_installs_overview<br>stg_google_play__stats_ratings_app_version<br>stg_google_play__stats_ratings_country<br>stg_google_play__stats_ratings_device<br>stg_google_play__stats_ratings_os_version<br>stg_google_play__stats_ratings_overview<br>stg_google_play__store_performance_country<br>stg_google_play__store_performance_source<br>stg_google_play__subscriptions_country | New field/model |  | inferred_app_name | Adds `inferred_app_name`, which is the text after the final period in `package_name`. Use it to match Google Play apps with apps from other stores. `package_name` is unchanged. |
 
 # dbt_google_play v1.4.0
 
