@@ -3,29 +3,7 @@ pr_number: 41
 schema_data_changes:
   entries:
   - models:
-    - google_play__app_version_report
-    - google_play__country_report
-    - google_play__device_report
-    - google_play__finance_report
-    - google_play__os_version_report
-    - google_play__overview_report
-    - stg_google_play__earnings
-    - stg_google_play__stats_crashes_app_version
-    - stg_google_play__stats_crashes_os_version
-    - stg_google_play__stats_crashes_overview
-    - stg_google_play__stats_installs_app_version
-    - stg_google_play__stats_installs_country
-    - stg_google_play__stats_installs_device
-    - stg_google_play__stats_installs_os_version
-    - stg_google_play__stats_installs_overview
-    - stg_google_play__stats_ratings_app_version
-    - stg_google_play__stats_ratings_country
-    - stg_google_play__stats_ratings_device
-    - stg_google_play__stats_ratings_os_version
-    - stg_google_play__stats_ratings_overview
-    - stg_google_play__store_performance_country
-    - stg_google_play__store_performance_source
-    - stg_google_play__subscriptions_country
+    - All staging and end models
     change_type: New field/model
     new: inferred_app_name
     is_breaking: false
