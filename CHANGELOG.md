@@ -1,3 +1,14 @@
+# dbt_google_play v1.5.0
+
+[PR #41](https://github.com/fivetran/dbt_google_play/pull/41) includes the following updates:
+
+## Schema/Data Change
+**1 total change • 0 possible breaking changes**
+
+| Data Model(s) | Change type | Old | New | Notes |
+| ------------- | ----------- | --- | --- | ----- |
+| All staging and end models | New field/model |  | inferred_app_name | Adds `inferred_app_name`, which is the text after the final period in `package_name`. Use it to match Google Play apps with apps from other stores. `package_name` is unchanged. |
+
 # dbt_google_play v1.4.0
 
 [PR #40](https://github.com/fivetran/dbt_google_play/pull/40) includes the following updates:

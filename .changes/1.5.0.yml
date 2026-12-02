@@ -1,0 +1,13 @@
+version: 1.5.0
+pr_number: 41
+schema_data_changes:
+  entries:
+  - models:
+    - All staging and end models
+    change_type: New field/model
+    new: inferred_app_name
+    is_breaking: false
+    notes: Adds `inferred_app_name`, which is the text after the final period in `package_name`.
+      Use it to match Google Play apps with apps from other stores. `package_name`
+      is unchanged.
+date: '2026-11-30'
